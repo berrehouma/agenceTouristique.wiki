@@ -28,7 +28,7 @@
 | Build basic React registration form | | |
 | Build basic React login form | | |
 
-### **Sprint 3: Core Features - Hotels Module (Weeks 5-6)**
+### **Sprint 3: Core Features - Trip Module (Weeks 5-6)**
 **Goal: Implement hotel management functionality**
 
 | To Do | In Progress | Done |
