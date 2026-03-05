@@ -122,3 +122,295 @@ ls -la
 5. Choose a folder on your computer to save the project
 
 6. Click "Open" when prompted
+
+### Step 5: Set Up Remotes (DO THIS ONCE)
+
+We'll set up ONLY ONE remote - origin pointing to YOUR fork:
+
+🖥️ CLI METHOD:
+```bash
+# Check current remote connections
+git remote -v
+# You should see 'origin' pointing to YOUR fork
+
+# If you don't see origin, add it:
+git remote add origin https://github.com/VOTRE_USERNAME/agencetouristique.git
+
+# Verify
+git remote -v
+```
+You should see:
+```bash
+origin   https://github.com/votreusername/agencetouristique.git (fetch)
+origin   https://github.com/votreusername/agencetouristique.git (push)
+```
+### 🖱️ VSCODE GUI METHOD:
+1. Open the cloned project in VS Code
+
+2. Click on Source Control icon (or press Ctrl+Shift+G)
+
+3. Click on "..." (more actions) at the top of Source Control panel
+
+4. Select "Remote" → "Add Remote"
+
+5. Enter name: origin
+
+6. Enter URL: https://github.com/VOTRE_USERNAME/agencetouristique.git
+
+7. To verify: Click on "..." → "Remote" → "Show Remote"
+
+## 3️⃣ Daily Development Workflow
+
+Every Day Before Starting Work:
+
+### **Step 1: Sync Your Fork on GitHub Website (EASY!)**
+
+This is the KEY STEP - you do this on [GitHub.com](https://github.com/):
+
+1. Open your browser and go to YOUR fork:
+```
+https://github.com/VOTRE_USERNAME/agencetouristique
+```
+2. **Click "Sync fork" button** (you'll see it near the top)
+
+> * If it says "This branch is up to date" → you're good!
+
+> * If it says "This branch is behind" → click "Update branch"
+
+3. **Wait** a few seconds while GitHub syncs your fork
+
+4. **Verify you see:** "This branch is up to date with berrehouma/agencetouristique"
+
+**That's it!** Your fork on GitHub is now updated with all latest changes from the main project.
+
+## **Step 2: Pull the Updates to Your Local Machine**
+🖥️ CLI METHOD:
+```bash
+# Make sure you're on main branch
+git checkout main
+
+# Pull the latest changes from YOUR fork
+git pull origin main
+
+# Your local code is now updated!
+```
+
+**🖱️ VSCODE GUI METHOD:**
+1. Open VS Code
+
+2. Click on Source Control icon (or press Ctrl+Shift+G)
+
+3. Make sure you're on main branch (check bottom-left corner)
+
+4. Click on "..." (more actions)
+
+5. Select "Pull" → "Pull from..."
+
+6. Select origin as remote and main as branch
+
+7. VS Code will show progress and completion message
+
+### Step 3: Create a New Branch for Your Feature
+🖥️ CLI METHOD:
+```bash
+# Create and switch to a new branch
+git checkout -b feature/issue-8-user-schema
+
+# NEVER work on main branch!
+```
+**🖱️ VSCODE GUI METHOD:**
+1. Click on the branch name in bottom-left corner (it says main)
+
+2. Select "Create new branch..." from the dropdown
+
+3. Enter branch name: feature/issue-8-user-schema
+
+4. Press Enter
+
+5. VS Code automatically switches to your new branch
+
+**Branch Naming Convention**
+
+Always use this format:
+
+
+```text
+feature/issue-NUMBER-short-description
+bugfix/issue-NUMBER-short-description
+docs/issue-NUMBER-short-description
+```
+**While You Work:**
+
+```text
+# Check what files you changed
+git status
+
+# See what's in your code
+git diff
+
+# Add specific files when ready
+git add src/models/User.js
+git add src/controllers/authController.js
+
+# Or add ALL changed files (be careful!)
+git add .
+
+# Commit with descriptive message
+git commit -m "Issue #8: Create User schema with roles"
+```
+**🖱️ VSCODE GUI METHOD:**
+1. Check changes: In Source Control panel, you'll see all changed files with M (modified) or U (untracked)
+
+2. Review changes: Click on any file to see the diff (what changed)
+
+3. Stage files:
+
+> * Hover over a file and click + to stage individual files
+
+> * Or click + next to "Changes" to stage all files
+
+4. Commit:
+
+> * Type your commit message in the text box
+
+> * Press Ctrl+Enter (or click the checkmark icon) to commit
+
+# Push Your Work to YOUR Fork:
+🖥️ CLI METHOD:
+```bash
+# First push (branch doesn't exist on GitHub yet)
+git push origin feature/issue-8-user-schema
+
+# After this, GitHub will show a link to create a Pull Request
+# Subsequent pushes to same branch
+git push origin feature/issue-8-user-schema
+```
+**🖱️ VSCODE GUI METHOD:**
+1. After committing, you'll see a "Publish Branch" button in Source Control panel
+
+2. Click "Publish Branch" (or click "..." → "Push")
+
+3. VS Code will show a notification when push is successful
+
+4. A link will appear to "Create Pull Request" - click it!
+
+## 4️⃣ Making Pull Requests
+What is a Pull Request (PR)?
+A PR is how you ask the project owner to pull your changes into the main project. It's where code review happens.
+
+**Step-by-Step PR Creation**
+
+### Step 1: Push Your Branch (as shown above)
+### Step 2: Create PR on GitHub
+ **From VS Code (after push):**
+
+1. Click the "Create Pull Request" link that appears after push
+
+2. This opens GitHub in your browser with PR form pre-filled
+
+**From GitHub Website:**
+
+1. Go to YOUR fork on GitHub: https://github.com/VOTRE_USERNAME/agencetouristique
+
+2. You'll see a yellow banner: "feature/issue-8-user-schema had recent pushes"
+
+3. Click **"Compare & pull request"**
+
+OR manually:
+
+1.Go to YOUR fork**
+
+2. Click "Pull requests" tab
+
+3. Click "New pull request"
+
+4. GitHub automatically sets:
+
+> *Base repository: berrehouma/agencetouristique (main project)
+
+> *Base branch: main
+
+5. Head repository: VOTRE_USERNAME/agencetouristique (your fork)
+
+6. Compare branch: feature/issue-8-user-schema (your branch)
+
+
+OR manually:
+
+Go to YOUR fork
+
+Click "Pull requests" tab
+
+Click "New pull request"
+
+GitHub automatically sets:
+
+Base repository: berrehouma/agencetouristique (main project)
+
+Base branch: main
+
+Head repository: VOTRE_USERNAME/agencetouristique (your fork)
+
+Compare branch: feature/issue-8-user-schema (your branch)
+
+### Step 3: Write a Perfect PR Description
+```markdown
+# Pull Request: Issue #8 - User Schema
+
+## 📝 Description
+This PR implements the User schema with role-based access control.
+
+## ✅ Changes Made
+- [x] Created User model with email, password, role fields
+- [x] Added email validation and uniqueness constraint
+- [x] Implemented role enum (client, admin, hotel, manager)
+- [x] Set up automatic timestamps
+
+## 🔗 Related Issue
+Closes #8
+
+## 🧪 How to Test
+1. Pull this branch locally
+2. Run `npm install`
+3. Test creating a user via Postman:
+   POST /api/users
+   Body: { "email": "test@test.com", "password": "123456", "role": "client" }
+4. Check MongoDB to verify user was created
+
+## 📸 Screenshots
+<!-- If UI changes, add screenshots here -->
+```
+
+**After PR Review**
+
+If reviewer requests changes:
+
+**🖥️ CLI METHOD:**
+```bash
+# Make changes locally
+git add .
+git commit -m "Issue #8: Fix requested changes - update validation"
+git push origin feature/issue-8-user-schema
+```
+
+**🖱️ VSCODE GUI METHOD:**
+1. Make the requested changes
+
+2. Stage the changed files (click + next to files)
+
+3. Commit with message (e.g., "Issue #8: Fix requested changes")
+
+4. Click "..." → "Push" (or use Ctrl+Shift+P → "Git: Push")
+
+5. The PR automatically updates with your new commits!
+
+# 🎯 Summary - The Simple Workflow
+1. 🌐 SYNC ON GITHUB WEBSITE (click "Sync fork")
+2. 💻 PULL in VS Code (Source Control → Pull)
+3. 🌿 CREATE branch (click branch name → Create new branch)
+4. ✏️ WRITE code (make your changes)
+5. ✅ COMMIT (stage files + write message + commit)
+6. 📤 PUSH (Publish Branch or Push)
+7. 🔀 CREATE PR (click the link or go to GitHub)
+8. 💬 WAIT for review and merge
+9. 🔄 REPEAT from step 1!
