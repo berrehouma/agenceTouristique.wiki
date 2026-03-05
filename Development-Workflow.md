@@ -10,7 +10,7 @@
 
 ---
 
-## 1️⃣ Understanding Our Workflow
+# 1️⃣ Understanding Our Workflow
 
 ### Simple 3-Step Flow
 <p align="center">
@@ -27,7 +27,7 @@
 
 ---
 
-## 2️⃣ Setting Up Your Git Environment
+# 2️⃣ Setting Up Your Git Environment
 
 ### Step 1: Install Git on Your Local Machine
 
@@ -159,7 +159,7 @@ origin   https://github.com/votreusername/agencetouristique.git (push)
 
 7. To verify: Click on "..." → "Remote" → "Show Remote"
 
-## 3️⃣ Daily Development Workflow
+# 3️⃣ Daily Development Workflow
 
 Every Day Before Starting Work:
 
