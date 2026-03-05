@@ -14,7 +14,7 @@
 
 | Issue # | Title | Labels | Story Points | Assignee | Status |
 |---------|-------|--------|--------------|----------|--------|
-| #1 | Learn MongoDB basics (courses/tutorials) | `type:learning` `priority:critical` | 3 | @farisbahloul @cheribchaima | ⏳ To Do |
+| #1 | Learn MongoDB basics (courses/tutorials) | `type:learning` `priority:critical` | 3 | @farisbahloul @cheribchaima | 🏗 In Progress  |
 | #2 | Learn Express.js fundamentals | `type:learning` `priority:critical` | 3 | @farisbahloul @cheribchaima | ⏳ To Do |
 | #3 | Learn React basics | `type:learning` `priority:critical` | 5 | @farisbahloul @cheribchaima | ⏳ To Do |
 | #4 | Setup Node.js/Express project structure | `type:feature` `priority:critical` | 2 | @farisbahloul | ⏳ To Do |
