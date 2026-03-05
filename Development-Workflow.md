@@ -1,12 +1,12 @@
 # 🔄 Git & GitHub Workflow Guide - Tourism Agency Platform PFE
 
 ## 📋 Table of Contents
-1. [Understanding Our Workflow](#1-understanding-our-workflow)
-2. [Setting Up Your Git Environment](#2-setting-up-your-git-environment)
-3. [Daily Development Workflow](#3-daily-development-workflow)
-4. [Making Pull Requests](#4-making-pull-requests)
-5. [Complete Workflow Example](#5-complete-workflow-example)
-6. [Quick Reference Checklist](#6-quick-reference-checklist)
+1. [Understanding Our Workflow](https://github.com/berrehouma/agenceTouristique/wiki/Development-Workflow/_edit#1%EF%B8%8F%E2%83%A3-understanding-our-workflow)
+2. [Setting Up Your Git Environment](https://github.com/berrehouma/agenceTouristique/wiki/Development-Workflow/_edit#2%EF%B8%8F%E2%83%A3-setting-up-your-git-environment)
+3. [Daily Development Workflow](https://github.com/berrehouma/agenceTouristique/wiki/Development-Workflow/_edit#3%EF%B8%8F%E2%83%A3-daily-development-workflow)
+4. [Making Pull Requests](https://github.com/berrehouma/agenceTouristique/wiki/Development-Workflow/_edit#4%EF%B8%8F%E2%83%A3-making-pull-requests)
+5. [Summary](https://github.com/berrehouma/agenceTouristique/wiki/Development-Workflow/_edit#-summary---the-simple-workflow)
+
 
 ---
 
